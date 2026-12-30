@@ -8,6 +8,14 @@ import java.util.List;
 public class BookSummaryTransformer {
 
     public BooksSummary summarize(List<BookDto> books) {
-        throw new UnsupportedOperationException("Not implemented yet");
+        if (books == null) {
+            throw new IllegalArgumentException("Book list must not be null");
+        }
+
+        List<String> titles = books.stream()
+                .map(BookDto::title)
+                .toList();
+
+        return new BooksSummary(titles, titles.size());
     }
 }
