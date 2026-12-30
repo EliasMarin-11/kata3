@@ -7,7 +7,7 @@ import java.util.List;
 
 public class BookSummaryTransformer {
 
-    public BooksSummary summarize(List<BookDto> books) {
+    public BooksSummary toSummary(List<BookDto> books) {
         if (books == null) {
             throw new IllegalArgumentException("Book list must not be null");
         }

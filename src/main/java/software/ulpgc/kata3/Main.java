@@ -28,7 +28,7 @@ public class Main {
             String targetUrl = resolveUrl(args, server.baseUrl());
 
             List<BookDto> books = client.fetchBooks(targetUrl);
-            BooksSummary summary = transformer.summarize(books);
+            BooksSummary summary = transformer.toSummary(books);
 
             writer.write(summary, DEFAULT_OUTPUT);
 
