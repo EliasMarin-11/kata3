@@ -18,11 +18,11 @@ public class Main {
 
     private static final Duration DEFAULT_TIMEOUT = Duration.ofSeconds(1);
     private static final Path DEFAULT_OUTPUT = Path.of("output", "books-summary.json");
-    private static final int DEFAULT_MIN_YEAR = 2015;
+    private static final int MIN_PUBLICATION_YEAR = 2015;
 
     public static void main(String[] args) {
         BookApiClient client = new BookApiClient(DEFAULT_TIMEOUT);
-        BookSummaryTransformer transformer = new BookSummaryTransformer(DEFAULT_MIN_YEAR);
+        BookSummaryTransformer transformer = new BookSummaryTransformer(MIN_PUBLICATION_YEAR);
         JsonSummaryWriter writer = new JsonSummaryWriter();
 
         try (LocalBookServer server = new LocalBookServer()) {
