@@ -99,4 +99,4 @@ mvn clean compile exec:java
   - Tiempo de espera agotado (`/books-slow`): comunica `[CONNECTION_OR_TIMEOUT] Request timed out after 1000 ms`.
   - Fallo de conexión (`http://localhost:59999/books`): comunica `[CONNECTION_OR_TIMEOUT] Connection error while calling http://localhost:59999/books: null`.
 - **Auditoría del repositorio:** revisión del historial de commits (`git log`) y ficheros rastreados (`git ls-files`), comprobación de ausencia de artefactos compilados (`target/`, `output/`, `.idea/`, `*.class`, `*.jar`), rutas personales absolutas o credenciales, y prueba de compilación/ejecución en clonado limpio.
-- **Vídeo explicativo:** Pendiente de enlace (en preparación — duración máxima: 7 minutos).
+- **Vídeo explicativo:** [Pendiente de enlace (en preparación — duración máxima: 7 minutos)](https://drive.google.com/file/d/1KW4gSI60GtlXx1YR9C1IbGFKpVxzPL7Z/view?usp=drive_link).
